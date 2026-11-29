@@ -65,14 +65,14 @@
   .name {
     font-family: "Pinyon Script", cursive;
     font-weight: 400;
-    font-size: calc(var(--w) * 0.058);
+    font-size: max(calc(var(--w) * 0.075), 26px);
     line-height: 1.1;
-    /* blind emboss, same as the drawing: the paper's own colour, raised by a
-       hairline highlight above and a hairline shadow below */
-    color: #88131d;
+    /* same blind emboss as the drawing: paper colour, a faint light edge on
+       top and a dark edge below */
+    color: #8a141e;
     filter:
-      drop-shadow(0 -0.5px 0 rgba(255, 215, 205, 0.38))
-      drop-shadow(0 0.75px 0 rgba(30, 0, 5, 0.7));
+      drop-shadow(0 -1px 0 rgba(255, 215, 205, 0.34))
+      drop-shadow(0 1px 0 rgba(30, 0, 5, 0.72));
     word-break: break-word;
   }
 
